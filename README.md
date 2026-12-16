@@ -1,46 +1,103 @@
-# 铁馆 3D（KongFit）
+**English** | [中文](README.zh.md)
 
-基于现有 V1 项目增量演进的 3D 虚拟健身房。当前归档版本：**V2.0.1 真实器械训练版**。
+<div align="center">
 
-## 源码归档
+# 🏋️ KongFit — Iron House 3D
 
-完整源码包已上传至本仓库根目录：
+### A real-time 3D virtual gym, right in your browser.
 
-- [iron-house-3d-v2.0.1-source.zip](./iron-house-3d-v2.0.1-source.zip)
-- 文件大小：234,921 bytes
-- SHA-256：`2d9f50226c3b6ed150bf67ec2c77ef9563ea044bff4049a804450a3a970af7d4`
+Walk in. Pick up the barbell. Get on the treadmill.
+No install, no backend, no account, no API key — just open it in your browser and train.
 
-已将仓库文件与交付目录中的本地 ZIP 做 Git Blob SHA 校验，结果完全一致；ZIP 内部完整性测试通过。
+![Version](https://img.shields.io/badge/version-2.0.1-orange)
+![WebGL2](https://img.shields.io/badge/WebGL2-required-blue)
+![No dependencies](https://img.shields.io/badge/dependencies-none-brightgreen)
+![Real-time 3D](https://img.shields.io/badge/real--time-3D-red)
 
-压缩包包含：
-- V2.0.1 可运行单文件 HTML
-- V1 原始 HTML 回滚基线
-- Node.js 测试脚本、逻辑测试结果
-- 浏览器测试日志
-- 项目交接文档、README 和版本说明
+</div>
 
-## 运行
+---
 
-解压后，使用支持 WebGL2 的 Chrome 或 Edge 打开：
+## Why KongFit?
 
-`铁馆3D_V2.0.1_真实器械训练版.html`
+Most fitness apps show you numbers. KongFit shows you the gym.
 
-如浏览器对 `file://` 有限制，可在解压目录运行：
+It is a real-time 3D training space built around the thing lifters actually care about: **the equipment, the movement, and the loop of a real workout.** Characters move through the floor, machines respond mechanically to the people using them, and signature lifts — treadmill running and barbell bench press — are built as complete training loops, not decorations.
+
+And getting in is effortless: **open your browser and walk in.** No client download, no installation wait.
+
+## ✨ Highlights
+
+- **Real-equipment training** — V2.0.1 focuses on authentic gym machines with mechanical linkage between the athlete and the equipment.
+- **Complete training loops** — treadmill and barbell bench press are implemented end to end, from approach to execution.
+- **Living gym floor** — animated characters, collision handling, and camera work designed to keep the space feeling occupied, not empty.
+- **Zero setup** — no dependencies, no server, no sign-up. If your browser supports WebGL2, you are already equipped.
+- **Versioned and verifiable** — the release archive includes the runnable build, the V1 rollback baseline, test scripts, test results, and handover notes.
+
+## 🚀 Quick Start
+
+1. Download [`iron-house-3d-v2.0.1-source.zip`](./iron-house-3d-v2.0.1-source.zip) from this repository.
+2. Unzip it.
+3. Open `铁馆3D_V2.0.1_真实器械训练版.html` in a WebGL2-capable Chrome or Edge.
+
+If your browser restricts local `file://` pages, serve the folder instead:
 
 ```bash
 python -m http.server 8000
 ```
 
-然后访问 `http://localhost:8000/铁馆3D_V2.0.1_真实器械训练版.html`。
+Then visit:
 
-无需安装依赖、后端、账号或 API Key。
+```text
+http://localhost:8000/铁馆3D_V2.0.1_真实器械训练版.html
+```
 
-## 测试状态
+That's it. No build step. No `npm install`. No keys.
 
-- Node.js 语法检查与逻辑回归测试：通过，详见压缩包内 `tests/test-results-v2.0.1.txt`。
-- 真实浏览器画面验收：未完成。当前执行环境的 Chromium 加载本地页面被策略阻止，详见 `tests/browser-test-log-v2.0.1.txt`。
-- 逻辑测试通过不等于真实 GPU 渲染、人物动作自然度或穿模视觉验收通过。
+## 📦 What's in the archive?
 
-## 开发边界
+| File | What it is |
+| --- | --- |
+| V2.0.1 runnable build | The complete training floor, current version |
+| V1 original build | Rollback baseline, kept for comparison |
+| Node.js test scripts | Syntax checks and logic regression tests |
+| `tests/test-results-v2.0.1.txt` | Logic test results for this release |
+| `tests/browser-test-log-v2.0.1.txt` | Browser test log and known verification limits |
+| Handover docs & release notes | How the project evolved and where it goes next |
 
-V2 以 V1 源码为基线增量开发；保留既有场景与交互，优先完善健身房内的人物动作、器械机械联动、碰撞/穿模、镜头、跑步机和杠铃卧推训练闭环。城市扩展暂缓。
+Archive integrity: 234,921 bytes · SHA-256 `2d9f50226c3b6ed150bf67ec2c77ef9563ea044bff4049a804450a3a970af7d4`
+
+## 🧭 Project Status
+
+KongFit V2 is an incremental evolution of the V1 gym — same space, deeper simulation. Current priorities:
+
+- Character movement quality inside the gym
+- Mechanical linkage between athletes and machines
+- Collision and clipping fixes
+- Camera behavior
+- Treadmill and bench-press training loops
+
+City-scale expansion is intentionally paused. The gym comes first.
+
+**Honest status:** Node.js syntax and logic regression tests pass. Full visual acceptance on a real GPU — rendering quality, movement naturalness, clipping — is still pending, and the test log in the archive says exactly where verification stopped. We would rather tell you that than oversell a screenshot.
+
+## 🛠️ Built With
+
+- WebGL2 real-time 3D rendering
+- Runs in real time in the browser — no client install, no backend
+- Node.js for automated logic testing
+
+## 📍 Roadmap
+
+- [ ] Real-GPU visual acceptance pass
+- [ ] More equipment with full training loops
+- [ ] Richer character animation and interaction
+- [ ] City expansion beyond the gym walls
+
+---
+
+<div align="center">
+
+**KongFit — the gym is open. Come lift.**
+
+</div>
