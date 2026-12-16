@@ -37,6 +37,8 @@ And getting in is effortless: **open your browser and walk in.** No client downl
 
 ## 🚀 Quick Start
 
+**[Play KongFit online](https://xiaoguaishou012-cmd.github.io/kongfit/)** — no download needed.
+
 Clone or download this repository, then open [`index.html`](./index.html) in a WebGL2-capable Chrome or Edge browser.
 
 ```bash
@@ -98,7 +100,7 @@ KongFit V2 is an incremental evolution of the V1 gym — same space, deeper simu
 
 City-scale expansion is intentionally paused. The gym comes first.
 
-**Honest status:** Node.js syntax and logic regression tests pass. Full visual acceptance on a real GPU — rendering quality, movement naturalness, clipping — is still pending, and the test log in the archive says exactly where verification stopped. We would rather tell you that than oversell a screenshot.
+**Honest status:** Node.js syntax and logic regression tests pass. The hosted demo has been smoke-tested in Chrome: initial 3D scene rendered and the 50-machine equipment menu opened. Full visual acceptance on a real GPU — rendering quality, movement naturalness, clipping — is still pending, and the test log in the archive says exactly where verification stopped. We would rather tell you that than oversell a screenshot.
 
 ## 🛠️ Built With
 
