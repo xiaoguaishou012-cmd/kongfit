@@ -1,0 +1,23 @@
+name: Logic regression
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Check inline JavaScript syntax
+        run: |
+          node -e "const fs=require('fs');const m=fs.readFileSync('index.html','utf8').match(/<script>([\\s\\S]*)<\\/script>/);if(!m)throw Error('Missing script');fs.writeFileSync('/tmp/kongfit.js',m[1]);"
+          node --check /tmp/kongfit.js
+      - name: Run mock logic and geometry regressions
+        run: node tests/test-world.js index.html
