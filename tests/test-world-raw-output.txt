@@ -1,0 +1,69 @@
+boot 50 8
+[
+  [ 'cafe', '-2,0' ],
+  [ 'gallery', '-2,2' ],
+  [ 'cinema', '-1,0' ],
+  [ 'park', '-1,1' ],
+  [ 'restaurant', '0,0' ]
+]
+cafe entry { x: -96, z: 96 } walk true path 1
+seat -2,0:cafe:-6:-3:1 true true true
+seat -2,0:cafe:-6:3:-1 true true true
+seat -2,0:cafe:-6:3:1 true true true
+seat -2,0:cafe:6:-3:1 true true true
+seat -2,0:cafe:6:3:-1 true true true
+seat -2,0:cafe:6:3:1 true true true
+gallery entry { x: -96, z: 224 } walk true path 1
+cinema entry { x: -32, z: 96 } walk true path 1
+seat -1,0:cinema:-4:-2 true true true
+seat -1,0:cinema:4:-2 true true true
+seat -1,0:cinema:7:-2 true true true
+seat -1,0:cinema:-4:2 true true true
+seat -1,0:cinema:4:2 true true true
+seat -1,0:cinema:7:2 true true true
+seat -1,0:cinema:-7:6 true true true
+seat -1,0:cinema:-4:6 true true true
+seat -1,0:cinema:4:6 true true true
+seat -1,0:cinema:7:6 true true true
+seat -1,1:bench:18 true true true
+seat -1,1:bench:46 true true true
+restaurant entry { x: 32, z: 96 } walk true path 1
+seat 0,0:restaurant:-6:-3:1 true true true
+seat 0,0:restaurant:-6:3:-1 true true true
+seat 0,0:restaurant:-6:3:1 true true true
+seat 0,0:restaurant:6:-3:1 true true true
+seat 0,0:restaurant:6:3:-1 true true true
+seat 0,0:restaurant:6:3:1 true true true
+home seat routes [ 5, 4, 4 ]
+nearby cafe { x: -96, z: 32 } 2
+nearby park { x: -96, z: -104 } 2
+nearby gallery { x: 96, z: 96 } 3
+seat animation/exit pass
+venue camera samples 928 0
+mock frame 1
+seat camera samples 288 0
+dynamic geometry floats near home vs distant 1445634 1207440
+Living-world lighting, weather, shelter, schedules, walkable resident samples PASS 66830
+Neighborhood: identities, proximity, occlusion, repeat visits, persistence, pause/resume PASS
+new district 5 -6,2 花园住宅区
+new district 6 -6,-3 湖畔公园
+new district 7 0,-4 邻里餐厅
+new district 8 -4,2 街区电影院
+new destination restaurant { x: 32, z: 96 }
+new destination cinema { x: -32, z: 96 }
+new destination lake { x: 96, z: 35 }
+new destination homes { x: 96, z: -39 }
+City ecosystem: new district layouts, lake collision, seats, navigation, animations PASS
+bus journey 1 3 false distance 192.0000000000003 stages [ 'walk', 'wait', 'board', 'ride', 'stop', 'exit' ]
+bus journey -1 5 false distance 320.0000000000005 stages [ 'walk', 'wait', 'board', 'ride', 'stop', 'exit' ]
+bus journey 1 5 true distance 63.999999999999964 stages [ 'walk', 'wait', 'board', 'ride', 'exit' ]
+Transit stations 99 route, early exit, cancellation and streamed geometry PASS
+V1 machine approach routes 50
+V1 zone routes 9
+V1 seat routes and transitions 6
+V1 fixture collision centers 23
+V1 gym camera geometry 272 0
+V2 shared machine-space and camera samples 400 0
+V2 treadmill: adjustable target, smooth ramp, belt/step sync, safety-clip return and dismount PASS
+V2 bench: 45 kg plate layout, 2 x 2 reps, rack/rest/unrack, completion and session recording PASS
+V2 bench cancellation: actual completed reps retained, planned reps not credited PASS

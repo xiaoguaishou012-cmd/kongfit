@@ -9,6 +9,7 @@
 推门进去，走到杠铃前，躺下卧推；或者上跑步机，跑起来。
 不用安装、不用后端、不用注册、不用 API Key——浏览器打开，就能开练。
 
+![许可证](https://img.shields.io/badge/License-MIT-green)
 ![版本](https://img.shields.io/badge/版本-2.0.1-orange)
 ![WebGL2](https://img.shields.io/badge/WebGL2-必需-blue)
 ![零依赖](https://img.shields.io/badge/依赖-无-brightgreen)
@@ -36,6 +37,18 @@
 
 ## 🚀 快速开始
 
+克隆或下载仓库后，使用支持 WebGL2 的 Chrome 或 Edge 打开 [`index.html`](./index.html)。
+
+```bash
+git clone https://github.com/xiaoguaishou012-cmd/kongfit.git
+cd kongfit
+python -m http.server 8000
+```
+
+浏览器访问 http://localhost:8000/ 即可。
+
+### 原始归档版本
+
 1. 下载本仓库的 [`iron-house-3d-v2.0.1-source.zip`](./iron-house-3d-v2.0.1-source.zip)。
 2. 解压。
 3. 用支持 WebGL2 的 Chrome 或 Edge 打开 `铁馆3D_V2.0.1_真实器械训练版.html`。
@@ -53,6 +66,12 @@ http://localhost:8000/铁馆3D_V2.0.1_真实器械训练版.html
 ```
 
 就这么多。没有构建步骤，没有 `npm install`，没有密钥。
+
+## 开发与贡献
+
+[当前可编辑源码](./index.html)采用单文件 HTML/WebGL2 架构，[V1 版本](./baseline/v1.html)作为历史回滚基线，原始 ZIP 不作修改。
+
+在仓库根目录运行 `node tests/test-world.js index.html`（Node.js 22+）。CI 对提交与 PR 运行语法和模拟逻辑回归测试。欢迎阅读[架构文档](docs/architecture.md)、[贡献指南](CONTRIBUTING.md)及[更新记录](CHANGELOG.md)。项目采用 MIT 许可证。训练数据仅为虚拟模拟，不代表真实运动测量结果。
 
 ## 📦 压缩包里有什么？
 

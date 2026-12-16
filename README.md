@@ -9,6 +9,7 @@
 Walk in. Pick up the barbell. Get on the treadmill.
 No install, no backend, no account, no API key — just open it in your browser and train.
 
+![License](https://img.shields.io/badge/License-MIT-green)
 ![Version](https://img.shields.io/badge/version-2.0.1-orange)
 ![WebGL2](https://img.shields.io/badge/WebGL2-required-blue)
 ![No dependencies](https://img.shields.io/badge/dependencies-none-brightgreen)
@@ -36,6 +37,18 @@ And getting in is effortless: **open your browser and walk in.** No client downl
 
 ## 🚀 Quick Start
 
+Clone or download this repository, then open [`index.html`](./index.html) in a WebGL2-capable Chrome or Edge browser.
+
+```bash
+git clone https://github.com/xiaoguaishou012-cmd/kongfit.git
+cd kongfit
+python -m http.server 8000
+```
+
+Open http://localhost:8000/ in your browser.
+
+### Original archived build
+
 1. Download [`iron-house-3d-v2.0.1-source.zip`](./iron-house-3d-v2.0.1-source.zip) from this repository.
 2. Unzip it.
 3. Open `铁馆3D_V2.0.1_真实器械训练版.html` in a WebGL2-capable Chrome or Edge.
@@ -53,6 +66,12 @@ http://localhost:8000/铁馆3D_V2.0.1_真实器械训练版.html
 ```
 
 That's it. No build step. No `npm install`. No keys.
+
+## Development & contribution
+
+The editable source is [`index.html`](./index.html); the original V1 baseline remains in [`baseline/v1.html`](./baseline/v1.html). The full archive is preserved without modification.
+
+Run `node tests/test-world.js index.html` (Node.js 22+). The automated workflow checks JavaScript syntax and mock logic regressions on pushes and pull requests. See [architecture](docs/architecture.md), [contributing](CONTRIBUTING.md), and [changelog](CHANGELOG.md). Contributions are MIT-licensed. Virtual training data is simulation only, not actual exercise measurements.
 
 ## 📦 What's in the archive?
 
